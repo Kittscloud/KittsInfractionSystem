@@ -1,53 +1,47 @@
 # KittsInfractionSystem
 *LabAPI Infraction Tool*
 
-[![License](https://img.shields.io/badge/License-AGPL%20v3.0-blue?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/blob/main/LICENSE)
-[![Downloads](https://img.shields.io/github/downloads/Kittscloud/KittsInfractionSystem/total?style=for-the-badge)](https://github.com/Kittscloud/ServerSpecificsSyncer/releases/latest)
-[![GitHub release](https://img.shields.io/github/v/release/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/releases/latest)
-[![](https://img.shields.io/badge/.NET-4.8.1-512BD4?logo=dotnet&logoColor=fff&style=for-the-badge)](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481)
-[![GitHub stars](https://img.shields.io/github/stars/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/stargazers)
-[![GitHub issues](https://img.shields.io/github/issues/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/issues)
+[![License](https://img.shields.io/badge/License-AGPL%20v3.0-blue?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/blob/main/LICENSE) [![Downloads](https://img.shields.io/github/downloads/Kittscloud/KittsInfractionSystem/total?style=for-the-badge)](https://github.com/Kittscloud/ServerSpecificsSyncer/releases/latest) [![GitHub release](https://img.shields.io/github/v/release/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/releases/latest) [![](https://img.shields.io/badge/.NET-4.8.1-512BD4?logo=dotnet&logoColor=fff&style=for-the-badge)](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481) [![GitHub stars](https://img.shields.io/github/stars/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/stargazers) [![GitHub issues](https://img.shields.io/github/issues/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/issues)
 
 `KittsInfractionSystem` is a tool that adds warning, tempmuting and infraction tracking to `SCP Secret Laboratory` using `LabAPI`.
 
 ## Consider Supporting?
 If you enjoy this project and would like to support future development, I would greatly appreciate it if you considered donating via my [`Ko-Fi`](https://ko-fi.com/kittscloud).
 
-## NuGet Package
-The [`NuGet Package`] offers easy intergation of this tool.
+## Installation
+`KittsInfractionSystem` is available in two editions:
 
-## How to use KittsInfractionSystem:
-There are two options when it comes to installing `KittsInfractionSystem`, normal and MongoDB.
-The difference between the two is that normal stores everything in a `.JSON` and MongoDB stores everything in a Mongo database. 
+- **Standard**: Stores all infractions in a local JSON file.
+- **MongoDB**: Stores all infractions in a MongoDB database.
 
-To install `KittsInfractionSystem` on your server, you will need:
-- `Newtonsoft.Json` `v13.0.4` or later.
-- `KittsInfractionSystem` latest verion.
+All required files can be found in the [`latest release`](https://github.com/Kittscloud/KittsInfractionSystem/releases/latest).
 
-To install `KittsInfractionSystem` with MonogDB on your server, you will need:
-- `DnsClient` `v1.6.1` or later.
-- `Microsoft.Extensions.Logging.Abstractions` `v2.0.0` or later.
-- `MognoDB.Bson` `v3.6.0` or later.
-- `MongoDB.Driver` `v3.6.0` or later.
-- `Newtonsoft.Json` `v13.0.4` or later.
-- `KittsInfractionSystem` latest verion.
+### Standard
+**Required files**
+- `KittsInfractionSystem.dll` (latest version)
+- `Newtonsoft.Json.dll` (`v13.0.4` or later)
 
-All of these files can be found in the [`latest release`](https://github.com/Kittscloud/KittsInfractionSystem/releases/latest).
+**Installation**
+- Place `KittsInfractionSystem.dll` in your `plugins` folder.
+- Place `Newtonsoft.Json.dll` in your `dependencies` folder.
 
-Once you have these:
-- Place `DnsClient.dll` in the `dependencies` folder, if applicable.
-- Place `Microsoft.Extensions.Logging.Abstractions.dll` in the `dependencies` folder, if applicable.
-- Place `MognoDB.Bson.dll` in the `dependencies` folder, if applicable.
-- Place `MognoDB.Driver.dll` in the `dependencies` folder, if applicable.
-- Place `Newtonsoft.Json.dll` in the `dependencies` folder.
-- Place `KittsInfractionSystem.dll` in the `plugins` folder.
+### MongoDB
+**Required files**
+- `KittsInfractionSystem-MongoDB.dll` (latest version)
+- `DnsClient.dll` (`v1.6.1` or later)
+- `Microsoft.Extensions.Logging.Abstractions.dll` (`v2.0.0` or later)
+- `MongoDB.Bson.dll` (`v3.14.1` or later)
+- `MongoDB.Driver.dll` (`v3.14.1` or later)
+
+**Installation**
+- Place `KittsInfractionSystem-MongoDB.dll` in your `plugins` folder.
+- Place all other `.dll` files in your `dependencies` folder.
 
 Run the server and you're set!
 
 ### Configurations:
 | Parameter                  | Type     | Description                                                            | Default Value                            |
 |----------------------------|----------|------------------------------------------------------------------------|------------------------------------------|
-| `IsEnabled`                | `bool`   | Is plugin enabled.                                                     | `true`                                   |
 | `Debug`                    | `bool`   | Sends debug logs to console.                                           | `false`                                  |
 | `MongoDBURI`               | `string` | MongoDB URI.                                                           | `"mongodb://username:password@ip:port/"` |
 | `MongoDBName`              | `string` | MongoDB name.                                                          | `KittsInfractionSystem`                  |
@@ -59,8 +53,6 @@ Run the server and you're set!
 
 ### Default YML Config File
 ```yml
-# Is plugin enabled
-is_enabled: true
 # Sends debug logs to console
 debug: false
 # Permission for warn command
@@ -75,8 +67,6 @@ jail_permissions: kts.jail
 
 ### MongoDB YML Config File
 ```yml
-# Is plugin enabled
-is_enabled: true
 # Sends debug logs to console
 debug: false
 # MongoDB URI
@@ -97,6 +87,10 @@ jail_permissions: kts.jail
 
 ### Want to use in your own project?
 To install in your project, simply reference the `KittsInfractionSystem.dll` file, found in the [`latest release`](https://github.com/Kittscloud/KittsMenuSystem/releases/latest).
+
+Alternatively, you can use the `NuGet Package` which can be found here:
+- [`KittsInfractionSystem`](https://www.nuget.org/packages/KittsInfractionSystem)
+- [`KittsInfractionSystem-MongoDB`](https://www.nuget.org/packages/KittsInfractionSystem-MongoDB)
 
 `KittsInfractionSystem.dll` is mainly a tool and does not have much to offer when referencing, the most important part is the `OnInfractionAdded` action which is called when an infraction is added.
 

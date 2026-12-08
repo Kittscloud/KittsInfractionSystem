@@ -1,4 +1,5 @@
 ﻿using CustomPlayerEffects;
+using InventorySystem.Items;
 using KittsInfractionSystem.Features.Database;
 using KittsInfractionSystem.Features.Enums;
 using KittsInfractionSystem.Features.Models;

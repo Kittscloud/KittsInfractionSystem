@@ -27,9 +27,9 @@
 		<Title>Kitts Infraction System</Title>
 		<Description>KittsInfractionSystem is a tool that adds warning, tempmuting and infraction tracking to SCP Secret Laboratory using LabAPI.</Description>
 		<Authors>Kittscloud</Authors>
-		<Version>0.3.4</Version>
+		<Version>0.3.5</Version>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
-		<PackageReadmeFile>READMENUGET.md</PackageReadmeFile>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
 		<PackageLicenseFile>LICENSE</PackageLicenseFile>
 		<PackageTags>infractions;moderation;admin-tools;server-management;rules;ban;kick;warning;game-server;SCP-SL;player-management;punishments;reporting;cheat-detection;plugin;admin-plugin;player-moderation</PackageTags>
 		<RepositoryUrl>https://github.com/Kittscloud/KittsInfractionSystem</RepositoryUrl>
@@ -38,7 +38,6 @@
 
 	<ItemGroup>
 	    <None Include="..\LICENSE"> <Pack>True</Pack><PackagePath>\</PackagePath> </None>
-		<None Include="..\READMENUGET.md"> <Pack>True</Pack><PackagePath>\</PackagePath> </None>
 		<None Include="..\README.md"> <Pack>True</Pack><PackagePath>\</PackagePath> </None>
 		<None Include="..\CHANGELOG.md"> <Pack>True</Pack><PackagePath>\</PackagePath> </None>
 	</ItemGroup>
@@ -67,15 +66,16 @@
 	<!-- NuGet Packages -->
     <ItemGroup>
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
-		<PackageReference Include="Northwood.LabAPI" Version="1.1.7" />
-		<PackageReference Include="PolySharp" Version="1.16.0" PrivateAssets="all" />
+		<!-- <PackageReference Include="Northwood.LabAPI" Version="1.2.0" /> -->
+		<PackageReference Include="PolySharp" Version="1.17.1" PrivateAssets="all" />
 
-		<PackageReference Condition=" '$(Configuration)' == 'Release-MongoDB' " Include="MongoDB.Driver" Version="3.10.0" />
+		<PackageReference Condition=" '$(Configuration)' == 'Release-MongoDB' " Include="MongoDB.Driver" Version="3.14.1" />
 	</ItemGroup>
 	
 	<!-- References -->
     <ItemGroup>
-		<Reference Include="Assembly-CSharp" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\Assembly-CSharp.dll" />
+		<Reference Include="Northwood.SCPSL" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\Northwood.SCPSL.dll" />
+		<Reference Include="LabApi" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\LabApi.dll" />
 		<Reference Include="CommandSystem.Core" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\CommandSystem.Core.dll" />
 		<Reference Include="Mirror" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\Mirror.dll" />
 		<Reference Include="UnityEngine.CoreModule" HintPath="..\..\$Resources\Local Admin Server\SCPSL_Data\Managed\UnityEngine.CoreModule.dll" />

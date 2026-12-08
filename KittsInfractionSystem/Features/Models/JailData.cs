@@ -1,4 +1,5 @@
 ﻿using CustomPlayerEffects;
+using InventorySystem.Items;
 using PlayerRoles;
 using System.Collections.Generic;
 using UnityEngine;

@@ -108,7 +108,7 @@ internal class Log
     /// <param name="level">Level of the message.</param>
     /// <param name="colour">Colour of the message.</param>
     internal static void Send(object message, LogLevel level = LogLevel.Info, ConsoleColor colour = ConsoleColor.Gray) =>
-        SendRaw($"[{level.ToString().ToUpper()}] [KittsMenuSystem] {message}", colour);
+        SendRaw($"[{level.ToString().ToUpper()}] [KittsInfractionSystem] {message}", colour);
 
     /// <summary>
     /// Sends a raw message to the console.

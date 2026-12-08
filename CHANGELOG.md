@@ -1,5 +1,8 @@
 # KittsInfractionSystem Changelog
 
+## Version 0.3.5
+- Updated `Dependencies` - Updated to the latest dependencies.
+
 ## Version 0.3.4
 - Updated `Dependencies` - Updated to the latest dependencies.
 - Removed `IsEnabled` - Removed the `IsEnabled` field from the config.
