@@ -28,6 +28,7 @@ All required files can be found in the [`latest release`](https://github.com/Kit
 ### MongoDB
 **Required files**
 - `KittsInfractionSystem-MongoDB.dll` (latest version)
+- `Newtonsoft.Json.dll` (`v13.0.4` or later)
 - `DnsClient.dll` (`v1.6.1` or later)
 - `Microsoft.Extensions.Logging.Abstractions.dll` (`v2.0.0` or later)
 - `MongoDB.Bson.dll` (`v3.14.1` or later)
