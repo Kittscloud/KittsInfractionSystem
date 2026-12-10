@@ -1,4 +1,4 @@
-# KittsInfractionSystem
+# KittsInfractionSystem !! NO LONGER MAINTAINED !!
 *LabAPI Infraction Tool*
 
 [![License](https://img.shields.io/badge/License-AGPL%20v3.0-blue?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/blob/main/LICENSE) [![Downloads](https://img.shields.io/github/downloads/Kittscloud/KittsInfractionSystem/total?style=for-the-badge)](https://github.com/Kittscloud/ServerSpecificsSyncer/releases/latest) [![GitHub release](https://img.shields.io/github/v/release/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/releases/latest) [![](https://img.shields.io/badge/.NET-4.8.1-512BD4?logo=dotnet&logoColor=fff&style=for-the-badge)](https://dotnet.microsoft.com/en-us/download/dotnet-framework/net481) [![GitHub stars](https://img.shields.io/github/stars/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/stargazers) [![GitHub issues](https://img.shields.io/github/issues/Kittscloud/KittsInfractionSystem?style=for-the-badge)](https://github.com/Kittscloud/KittsInfractionSystem/issues)
